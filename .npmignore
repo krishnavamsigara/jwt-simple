@@ -1,0 +1,24 @@
+# Folders to ignore
+node_modules/
+example/
+test/
+tests/
+coverage/
+.github/
+.vscode/
+
+# Environment & config
+.env
+.env.*
+npm-debug.log
+.DS_Store
+
+# Git files
+.git
+.gitignore
+
+# OS/App junk
+Thumbs.db
+
+# Logs
+*.log

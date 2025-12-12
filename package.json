@@ -1,0 +1,24 @@
+{
+  "name": "jwt-simple-utils",
+  "version": "1.0.0",
+  "description": "Small wrapper around jsonwebtoken for easy token sign/verify/decode",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "lib/"
+  ],
+  "keywords": [
+    "jwt",
+    "jsonwebtoken",
+    "token",
+    "auth"
+  ],
+  "author": "Gara Krishnavamsi <garakrishnavamsi2004@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "jsonwebtoken": "^9.0.3"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
